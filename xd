@@ -1,1 +1,1 @@
-local carlos = game.Players  local picho = carlos.LocalPlayer   picho:Kick("ALEJO TE CREISTE ESTE SCRIPT POR PENDEJOOO")
+local carlos = game.Players  local picho = carlos.LocalPlayer   picho:Kick("SANTI TE CREISTE ESTE SCRIPT POR PENDEJOOO")
